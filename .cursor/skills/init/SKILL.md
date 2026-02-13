@@ -1,5 +1,5 @@
 ---
-name: interface-design:init
+name: init
 description: Build UI with craft and consistency. For interface design (dashboards, apps, tools) — not marketing sites.
 ---
 
@@ -7,7 +7,7 @@ description: Build UI with craft and consistency. For interface design (dashboar
 
 Before writing any code, read this file completely:
 
-1. `../skills/interface-design/SKILL.md` — the foundation, principles, craft knowledge, and checks
+1. `../interface-design/SKILL.md` — the foundation, principles, craft knowledge, and checks
 
 Do not skip this. The craft knowledge is in this file.
 
@@ -62,7 +62,7 @@ Signature: [one element unique to this product]
 
 Direction: [approach that connects to the above]"
 
-[AskUserQuestion: "Does that direction feel right?"]
+[Ask: "Does that direction feel right?"]
 ```
 
 ## Flow

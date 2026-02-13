@@ -1,17 +1,17 @@
 ---
-name: interface-design:extract
+name: extract
 description: Extract design patterns from existing code to create a system.md file.
 ---
 
-# interface-design extract
+# Extract
 
 Extract design patterns from existing code to create a system.
 
 ## Usage
 
 ```
-/extract          # Extract from common UI paths
-/extract <path>   # Extract from specific directory
+extract          # Extract from common UI paths
+extract <path>   # Extract from specific directory
 ```
 
 ## What to Extract

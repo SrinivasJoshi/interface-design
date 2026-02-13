@@ -1,9 +1,9 @@
 ---
-name: interface-design:status
+name: status
 description: Show current design system state including direction, tokens, and patterns.
 ---
 
-# interface-design status
+# Status
 
 Show current design system state.
 
@@ -39,7 +39,7 @@ No design system found.
 
 Options:
 1. Build UI → system will be established automatically
-2. Run /interface-design:extract → pull patterns from existing code
+2. Run extract skill → pull patterns from existing code
 ```
 
 ## Implementation

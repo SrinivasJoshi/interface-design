@@ -1,17 +1,17 @@
 ---
-name: interface-design:audit
+name: audit
 description: Check existing code against your design system for spacing, depth, color, and pattern violations.
 ---
 
-# interface-design audit
+# Audit
 
 Check existing code against your design system.
 
 ## Usage
 
 ```
-/audit <path>     # Audit specific file/directory
-/audit            # Audit common UI paths
+audit <path>     # Audit specific file/directory
+audit            # Audit common UI paths
 ```
 
 ## What to Check
@@ -57,7 +57,7 @@ No design system to audit against.
 
 Create a system first:
 1. Build UI → establish system automatically
-2. Run /extract → create system from existing code
+2. Run extract skill → create system from existing code
 ```
 
 ## Implementation

@@ -1,5 +1,5 @@
 ---
-name: interface-design:critique
+name: critique
 description: Critique your build for craft, then rebuild what defaulted.
 ---
 

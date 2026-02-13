@@ -383,9 +383,9 @@ For more detail on specific topics:
 - `references/validation.md` — Memory management, when to update system.md
 - `references/critique.md` — Post-build craft critique protocol
 
-# Commands
+# Related Skills
 
-- `/interface-design:status` — Current system state
-- `/interface-design:audit` — Check code against system
-- `/interface-design:extract` — Extract patterns from code
-- `/interface-design:critique` — Critique your build for craft, then rebuild what defaulted
+- `status` — Current system state
+- `audit` — Check code against system
+- `extract` — Extract patterns from code
+- `critique` — Critique your build for craft, then rebuild what defaulted
